@@ -1,0 +1,10 @@
+---
+description: Use React 19 features to access context and state
+globs: **/*.tsx
+alwaysApply: true
+---
+
+# Use React 19 features for accesing state and context
+
+- To use a context you can do `const { state } = use(AppSettings)`
+- Import "use" from React and import state directly

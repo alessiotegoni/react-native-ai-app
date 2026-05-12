@@ -1,0 +1,14 @@
+---
+description: Enforce dimension tokens from src/theme/dimensions.ts
+globs: **/*.tsx
+alwaysApply: true
+---
+
+# Use Dimension Tokens from `src/theme/dimensions`
+
+- Never hardcode spacing (`padding`, `margin`, `gap`) as raw numbers — use `SPACING.*` (`NONE`, `XXS`, `XS`, `SM`, `MD`, `LG`, `XL`, `XXL`)
+- Never hardcode `borderRadius` as raw numbers — use `BORDER_RADIUS.*` (`NONE`, `SM`, `MD`, `LG`, `FULL`)
+- Never hardcode `borderWidth` as raw numbers — use `BORDER_WIDTH.*` (`NONE`, `THIN`, `MEDIUM`, `THICK`)
+- All three are imported from `@/theme/dimensions`
+- Presets are selected in `src/config/app.ts` via a single string per category (`spacing`, `borderRadius`, `borderWidth`). Concrete values are resolved in `src/theme/dimensions.ts` — never edit the preset tables unless adding a new preset
+- Exception: fixed element sizes (`width`, `height`, `fontSize`, icon sizes) may use raw numbers when they aren't spacing/radius/border concerns

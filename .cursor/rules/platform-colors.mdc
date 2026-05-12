@@ -1,0 +1,14 @@
+---
+description: Enforce platform-aware colors from src/theme/colors.ts
+globs: **/*.tsx
+alwaysApply: true
+---
+
+# Use Platform Colors from `src/theme/`
+
+- Never hardcode colors (`#hex`, `rgb(...)`, named colors) in components
+- Use `getSystemColor(key)` for surfaces, text, and semantic colors (`background`, `secondaryBackground`, `text`, `secondaryText`, `separator`, `link`)
+- Use `brand.primary`, `brand.onPrimary`, `brand.accent`, `brand.onAccent` for brand colors
+- Both are imported from `@/theme/colors`
+- `on*` tokens (`onPrimary`, `onAccent`) are contrast pairs — only use them on their matching color surface (e.g. `onPrimary` text on a `primary` background). Never on system surfaces like tab bars, nav bars, or screen backgrounds
+- Use `brand.primary` for interactive chrome: tab tint, tab indicator, nav bar back buttons. Use `getSystemColor("link")` only for inline text links

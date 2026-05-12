@@ -1,0 +1,19 @@
+---
+description: Use Text from @codewithbeto/ui
+globs: **/*.tsx
+alwaysApply: true
+---
+
+# Use `Text` from `@codewithbeto/ui`
+
+- Always import `Text` from `@codewithbeto/ui` — never from `react-native`
+- Use `type` and `weight` props instead of creating fontSize/fontWeight styles — this keeps text consistent across the app and avoids one-off style objects
+- Available `type` values: `xs`, `sm`, `default`, `lg`, `xl`, `2xl`–`12xl`, `title`, `subtitle`, `body`, `caption`, `link`
+- Available `weight` values: `"normal"`, `"bold"`, or numeric `"100"`–`"900"`
+- Only use `style` for non-text concerns (color, margin, fontFamily, letterSpacing, etc.)
+
+```tsx
+<Text type="xl" weight="700" style={{ color }}>Heading</Text>
+<Text type="xs" weight="600">Label</Text>
+<Text type="caption">Small note</Text>
+```
