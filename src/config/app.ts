@@ -19,7 +19,7 @@ export const appConfig = {
   // `slug` and `albumName` are derived from `name`.
   name: APP_NAME,
   slug: toSlug(APP_NAME),
-  bundleId: "dev.codewithbeto.platano",
+  bundleId: "com.tega.ai-app",
   description: "AI-powered image generation",
   contactEmail: "hello@example.com",
   albumName: `${APP_NAME} - Generations`,

@@ -1,5 +1,5 @@
 import type { Stack } from "expo-router";
-import { AndroidSymbol } from "expo-symbols";
+import type { AndroidSymbol } from "expo-symbols";
 import type { PressableScale } from "pressto";
 import type { ComponentProps, ReactNode } from "react";
 

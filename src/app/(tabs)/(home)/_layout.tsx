@@ -23,6 +23,7 @@ export default function HomeLayout() {
         options={{
           presentation: "formSheet",
           sheetGrabberVisible: true,
+          sheetCornerRadius: 30,
           sheetAllowedDetents: [0.7],
         }}
       />
